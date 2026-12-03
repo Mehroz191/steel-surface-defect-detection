@@ -84,5 +84,3 @@ This saves copies of the images with the detected defects drawn on them in `outp
 Mehroz, Department of Electrical Engineering, University of Engineering and Technology, Peshawar
 
 - GitHub: [Mehroz191](https://github.com/Mehroz191)
-- LinkedIn: [linkedin.com/in/mehroz-khan-77341a167](https://www.linkedin.com/in/mehroz-khan-77341a167)
-- Email: mehrozkhan473@gmail.com
